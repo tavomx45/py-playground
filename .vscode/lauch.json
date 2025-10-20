@@ -1,0 +1,53 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "▶️ Sysinfo (python -m py_playground.sysinfo)",
+      "type": "python",
+      "request": "launch",
+      "module": "py_playground.sysinfo",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    },
+    {
+      "name": "▶️ Hello con args (python -m py_playground.hello)",
+      "type": "python",
+      "request": "launch",
+      "module": "py_playground.hello",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "args": [
+        "-n",
+        "Gustavo"
+      ]
+    },
+    {
+      "name": "🧪 Pytest - tests/",
+      "type": "python",
+      "request": "launch",
+      "module": "pytest",
+      "console": "integratedTerminal",
+      "justMyCode": false,
+      "args": [
+        "-q",
+        "tests"
+      ],
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}/src"
+      }
+    },
+    {
+      "name": "🧲 Attach a proceso Python",
+      "type": "python",
+      "request": "attach",
+      "connect": {
+        "host": "localhost",
+        "port": 5678
+      },
+      "justMyCode": true
+    }
+  ]
+}
